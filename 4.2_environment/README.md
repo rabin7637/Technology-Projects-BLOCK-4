@@ -15,14 +15,17 @@ First, choose:
 *Give one‑sentence findings for (a) the data‑centre operator or (b) the digital platform. State the single most impactful improvement you recommend to each, with one reason why it would help.*
 
 ---
-
-## 2) Case A — Data‑centre operator: <Operator name>
+https://www.equinix.com/data-centers
+## 2) Case A — Data‑centre operator: <Equinix>
 
 ### 2.1 What they report (energy, carbon by scope, water)
 *Bullet the most recent **quantitative** facts the operator discloses. Include any notes on Scope 1/2/3, renewable/clean‑power strategy, and **water** (e.g., WUE or water‑reduction initiatives). Each item should end with an inline citation link.*
 
 - Example: "Scope 2 (location‑based) trend in region X …" (source)
 - Example: "Water reporting / WUE (if published) …" (source)
+- 282 Data Centers situated world wide  (https://www.equinix.com/data-centers)
+- 95 Data centers in the US with 2785 MW (https://usdatamap.com/company/equinix)
+- 4.6 Billion of water consumed in 2025 with 0.95 WUE efficiency  (https://blog.equinix.com/blog/2026/03/19/a-guide-to-responsible-water-use-in-data-centers)
 
 ### 2.2 LB vs MB in practice (2–4 sentences)
 *Explain the difference between **location‑based (LB)** and **market‑based (MB)** emissions for electricity, and why LB is the right view for **engineering choices** (region/time). If available, add one sentence referencing your operator’s cloud carbon tooling (e.g., AWS CCFT, Google Carbon Footprint, Azure Carbon Optimisation) and what it shows.*
@@ -36,6 +39,9 @@ First, choose:
 
 ### 3.1 What’s public (policies, metrics)
 *Summarise what the platform or its parent company reports about energy/carbon (by scope where applicable) and any relevant targets or initiatives. Use concrete numbers where possible and cite.*
+
+-8200 tons CO2e a year from a 2022 report   (https://www.idleforest.com/carbon-footprint/twitter)
+-
 
 ### 3.2 Operational realities & carbon‑aware opportunities (≈1 paragraph)
 *Identify the dominant workloads (e.g., video streaming vs. AI inference) and describe **one** realistic way to reduce LB emissions **without harming user experience** (e.g., time‑shifting non‑urgent batch work, region choice for background analytics, demand‑shaping during dirty hours). Cite at least one supporting source.*
